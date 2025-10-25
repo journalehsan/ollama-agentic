@@ -1,0 +1,23 @@
+{
+  "name": "ollama-agentic",
+  "version": "1.0.0",
+  "description": "An agentic client for Ollama - make files and run commands via simple TUI",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "ollama-agent": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js --dev"
+  },
+  "keywords": ["ollama", "agent", "tui", "cli"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "zx": "^7.2.3",
+    "axios": "^1.6.5",
+    "blessed": "^0.1.81",
+    "chalk": "^5.3.0"
+  }
+}
